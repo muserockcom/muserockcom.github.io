@@ -1,20 +1,37 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MuseRock — Your Music Video Center.</title><link rel="icon" href="mark.svg">
-<style>
-*{box-sizing:border-box}body{margin:0;color:#f8f7ff;background:#110e20;font:16px system-ui,sans-serif}
-main{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:6vh 8vw;overflow:hidden;background:radial-gradient(ellipse at 85% 50%,#3c2875,transparent 54%)}
-header,footer,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{font-size:26px;letter-spacing:-1px;font-weight:750}
-section{position:relative;padding:8vh 0}strong{color:#ecff96;font:600 14px system-ui;letter-spacing:.12em}
-h1{font-size:clamp(42px,7.4vw,144px);line-height:1.01;letter-spacing:-.065em;margin:.35em 0}
-p{color:#cec6ea;font-size:clamp(17px,1.8vw,30px);line-height:1.6}span{font-size:.76em}
-footer{justify-content:space-between;color:#bbb2db;font-size:14px}a{color:white;text-underline-offset:6px}
-aside{position:absolute;right:0;top:10%;width:32%;height:80%;display:flex;align-items:center;justify-content:space-between;transform:skewY(-15deg)}
-i{width:4%;border-radius:40px;background:linear-gradient(#ecff96,#9380ff 65%,#6841fc)}
-@media(max-width:750px){aside{position:static;height:11vh;width:100%;margin-bottom:5vh;transform:none}section{padding:5vh 0}}
-</style>
-<main><header><img width="42" src="mark.svg" alt="">MuseRock</header>
-<section><aside aria-hidden="true"><i style="height:8%"></i><i style="height:18%"></i><i style="height:30%"></i><i style="height:18%"></i><i style="height:52%"></i><i style="height:78%"></i><i style="height:46%"></i><i style="height:24%"></i><i style="height:55%"></i><i style="height:100%"></i><i style="height:76%"></i><i style="height:36%"></i><i style="height:18%"></i><i style="height:43%"></i><i style="height:64%"></i><i style="height:39%"></i><i style="height:20%"></i><i style="height:10%"></i></aside>
-<strong>COMING SOON · 即将上线</strong>
-<h1>Your Music<br>Video Center.</h1><p>Play and Record for Fun.<br><span lang="zh-CN">你的音乐视频创作中心。享受音乐，记录快乐。</span></p></section>
-<footer>Windows &amp; macOS<nav><a href="https://github.com/muserockcom/muserock-community">GitHub Community ↗</a><a lang="zh-CN" href="https://gitee.com/muserockcom/muserock-community">Gitee 中文社区 ↗</a></nav></footer></main></html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MuseRock · Windows 和 Mac 弹唱录制与混音</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<header><a class="brand" href="index.html"><img src="mark.svg" width="36" height="36" alt="">MuseRock</a>
+<nav><a href="studio/index.html" lang="en">Studio Solution</a><a href="support/index.html">技术支持</a><a lang="en" href="en/index.html">English</a></nav></header>
+<main><section class="hero">
+<div class="intro"><b class="eyebrow">Windows &amp; Mac　/　应用预览</b>
+<h1>你的音乐视频<br>创作中心。</h1><p><strong>享受音乐，记录快乐。</strong></p>
+<p>接上键盘、吉他和麦克风，用熟悉的音源和效果器录下一次弹唱。录完再调人声和乐器的比例，配上相机画面，在电脑上完成作品。</p>
+<a href="studio/index.html">查看两套录制方案　→</a>
+<small>Windows 和 Mac 分别买断　·　<a href="#pricing">查看定价</a></small></div>
+<div class="deck"><div class="row"><strong>混音台</strong><small>TAKE　01</small></div>
+<div class="time"><span>00:00</span><span>00:05</span><span>00:10</span><span>00:15</span><span>00:20</span></div><div class="track"><div class="wave" aria-hidden="true"></div>
+<label>人声<input type="range" min="0" max="100" value="85"><output>85%</output></label></div><div class="track"><div class="wave" aria-hidden="true"></div>
+<label>App 琴声<input type="range" min="0" max="100" value="55"><output>55%</output></label></div><small>拖动滑杆查看音量变化示意。网页不录音、不播放。</small></div></section>
+<div class="steps"><section><h2>录下声音</h2><p>选好麦克风和音源，戴上耳机试弹、试唱，分别确认电平。</p></section>
+<section><h2>加上画面</h2><p>先打开预览，确认手部和人脸都在画面里，再开始录制。</p></section>
+<section><h2>听好再导出</h2><p>分别试听分轨，调好人声和琴声的比例。导出 WAV 音频或 MP4 视频。</p></section>
+</div>
+<section class="pricing" id="pricing" aria-labelledby="price-title">
+<div><b class="eyebrow">Windows &amp; Mac　/　正式版定价</b>
+<h2 id="price-title">一次买断，使用全部功能</h2>
+<p>Windows 和 Mac 分别授权。已购版本可永久使用，同一大版本内免费更新。无需注册 MuseRock 账号。</p>
+<p>无试用、无订阅、无促销。无广告、无水印。</p>
+<a href="support/index.html#license">了解授权与设备兼容性 →</a></div>
+<div class="rates"><dl><dt>中国大陆</dt><dd>¥68</dd><dt>海外</dt><dd>US$9.99</dd></dl>
+<small>每个平台单独计价 · 尚未开售</small></div>
+</section>
+<script src="mixer.js" defer></script></main>
+<footer><span>© MuseRock</span>
+<nav><a href="support/index.html">技术支持</a><a href="privacy/index.html">隐私政策</a><a href="terms/index.html">用户协议</a></nav></footer>
+</body></html>
